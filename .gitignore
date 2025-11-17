@@ -1,0 +1,50 @@
+# Logs
+# (Из вашего файла)
+logs 
+*.log 
+npm-debug.log* 
+yarn-debug.log* 
+yarn-error.log* 
+pnpm-debug.log* 
+lerna-debug.log* 
+
+# Библиотеки (уже было в вашем файле)
+node_modules 
+
+# Папки сборки (Из вашего файла)
+dist 
+dist-ssr 
+
+# Локальные файлы (Из вашего файла)
+*.local 
+
+# Редакторы кода (Из вашего файла)
+.vscode/* 
+!.vscode/extensions.json 
+.idea 
+.DS_Store 
+*.suo 
+*.ntvs* 
+*.njsproj 
+*.sln 
+*.sw? 
+
+# --- ДОБАВЛЕНО: Безопасность (Энвы) ---
+# Игнорируем все файлы .env, .env.local, .env.production и т.д.
+.env
+.env.*
+# НО! Оставляем примеры файлов, чтобы другие знали, какие переменные нужны
+!.env.example
+!.env.template
+
+# --- ДОБАВЛЕНО: Библиотеки (Python) ---
+# Игнорируем стандартные папки виртуальных окружений Python
+venv/
+.venv/
+env/
+.env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+*.pyo
